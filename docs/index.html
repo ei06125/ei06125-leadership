@@ -15,6 +15,7 @@
     </div>
     <nav aria-label="Page sections">
       <a class="active" href="#overview">Overview</a>
+      <a href="#themes">Themes</a>
       <a href="#roadmap">Roadmap</a>
     </nav>
   </header>
@@ -23,44 +24,52 @@
     <section id="overview" class="section">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">Now</p>
-          <h2>Delivery overview</h2>
+          <p class="eyebrow">Organizational maturity</p>
+          <h2>CMMI level</h2>
         </div>
         <time id="updated-at"></time>
       </div>
 
       <div class="metrics" aria-label="Leadership metrics">
+        <article class="metric accent">
+          <span class="metric-label">CMMI maturity</span>
+          <strong>Level 1</strong>
+          <span class="metric-note">Initial — baseline assessment</span>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Target maturity</span>
+          <strong>Level 3</strong>
+          <span class="metric-note">Defined</span>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Active OKRs</span>
+          <strong id="okr-count">0</strong>
+          <span class="metric-note">strategic outcomes</span>
+        </article>
         <article class="metric">
           <span class="metric-label">Active initiatives</span>
           <strong id="active-count">0</strong>
           <span class="metric-note">in progress</span>
         </article>
-        <article class="metric">
-          <span class="metric-label">Planned</span>
-          <strong id="planned-count">0</strong>
-          <span class="metric-note">up next</span>
-        </article>
-        <article class="metric">
-          <span class="metric-label">Completed</span>
-          <strong id="completed-count">0</strong>
-          <span class="metric-note">this roadmap</span>
-        </article>
-        <article class="metric accent">
-          <span class="metric-label">Overall progress</span>
-          <strong id="progress-total">0%</strong>
-          <span class="metric-note">weighted by work items</span>
-        </article>
       </div>
 
       <div class="progress-panel">
         <div class="progress-copy">
-          <p class="eyebrow">Portfolio</p>
-          <h3>Quarterly momentum</h3>
+          <p class="eyebrow">Assessment status</p>
+          <h3>Formal appraisal: not yet</h3>
         </div>
-        <div class="progress-track" aria-label="Overall roadmap progress">
-          <span id="progress-bar"></span>
+        <p class="assessment-copy">Level 1 reflects the current need to establish standardized process, organizational assets, governance, and measurement. Level 3 is the target: defined, repeatable processes across the ei06125 organization.</p>
+      </div>
+    </section>
+
+    <section id="themes" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Strategy</p>
+          <h2>Themes and OKRs</h2>
         </div>
       </div>
+      <div id="theme-list" class="themes"></div>
     </section>
 
     <section id="roadmap" class="section">
