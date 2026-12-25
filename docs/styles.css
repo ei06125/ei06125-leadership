@@ -109,6 +109,91 @@ nav a:hover {
   gap: 12px;
 }
 
+.okr-section {
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.okr-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.okr-heading h2 {
+  margin: 4px 0 0;
+  font-size: 1.25rem;
+}
+
+.okr-heading > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.okr-table {
+  display: grid;
+}
+
+.okr-row {
+  display: grid;
+  grid-template-columns: 220px 140px 1fr;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.okr-row:last-child {
+  border-bottom: 0;
+}
+
+.okr-name h3 {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+}
+
+.okr-name p,
+.okr-details p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.okr-level {
+  display: grid;
+  gap: 2px;
+}
+
+.okr-level strong {
+  color: var(--blue);
+  font-size: 1.05rem;
+}
+
+.okr-level span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.okr-details {
+  display: grid;
+  gap: 5px;
+}
+
+.okr-details span {
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
 .metric,
 .progress-panel,
 .roadmap-item {
@@ -375,15 +460,20 @@ footer {
     align-items: flex-start;
   }
 
-  nav {
-    display: none;
-  }
-
   .metrics {
     grid-template-columns: repeat(2, 1fr);
   }
 
   .themes {
+    grid-template-columns: 1fr;
+  }
+
+  .okr-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .okr-row {
     grid-template-columns: 1fr;
   }
 

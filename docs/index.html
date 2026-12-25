@@ -4,36 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f7fb">
-  <title>ei06125 Leadership</title>
+  <title>Overview | ei06125 Leadership</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <header class="topbar">
     <div>
       <p class="eyebrow">ei06125</p>
-      <h1>Leadership dashboard</h1>
+      <h1>Leadership</h1>
     </div>
-    <nav aria-label="Page sections">
-      <a class="active" href="#overview">Overview</a>
-      <a href="#themes">Themes</a>
-      <a href="#roadmap">Roadmap</a>
+    <nav aria-label="Leadership pages">
+      <a class="active" href="./index.html" aria-current="page">Overview</a>
+      <a href="./themes.html">Themes</a>
+      <a href="./roadmap.html">Roadmap</a>
     </nav>
   </header>
 
   <main>
-    <section id="overview" class="section">
+    <section class="section">
       <div class="section-heading">
         <div>
           <p class="eyebrow">Organizational maturity</p>
-          <h2>CMMI level</h2>
+          <h2>CMMI overview</h2>
         </div>
         <time id="updated-at"></time>
       </div>
 
-      <div class="metrics" aria-label="Leadership metrics">
+      <div class="metrics">
         <article class="metric accent">
-          <span class="metric-label">CMMI maturity</span>
-          <strong>Level 1</strong>
+          <span class="metric-label">Baseline maturity</span>
+          <strong id="baseline-level">Level 1</strong>
           <span class="metric-note">Initial — baseline assessment</span>
         </article>
         <article class="metric">
@@ -42,50 +42,27 @@
           <span class="metric-note">Defined</span>
         </article>
         <article class="metric">
-          <span class="metric-label">Active OKRs</span>
+          <span class="metric-label">OKRs</span>
           <strong id="okr-count">0</strong>
           <span class="metric-note">strategic outcomes</span>
         </article>
         <article class="metric">
-          <span class="metric-label">Active initiatives</span>
-          <strong id="active-count">0</strong>
-          <span class="metric-note">in progress</span>
+          <span class="metric-label">Defined or higher</span>
+          <strong id="defined-count">0</strong>
+          <span class="metric-note">mature OKRs</span>
         </article>
       </div>
 
-      <div class="progress-panel">
-        <div class="progress-copy">
-          <p class="eyebrow">Assessment status</p>
-          <h3>Formal appraisal: not yet</h3>
+      <div class="okr-section">
+        <div class="okr-heading">
+          <div>
+            <p class="eyebrow">Objectives</p>
+            <h2>OKR maturity</h2>
+          </div>
+          <p>Baseline assessment; not a formal CMMI appraisal.</p>
         </div>
-        <p class="assessment-copy">Level 1 reflects the current need to establish standardized process, organizational assets, governance, and measurement. Level 3 is the target: defined, repeatable processes across the ei06125 organization.</p>
+        <div id="okr-list" class="okr-table" aria-live="polite"></div>
       </div>
-    </section>
-
-    <section id="themes" class="section">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">Strategy</p>
-          <h2>Themes and OKRs</h2>
-        </div>
-      </div>
-      <div id="theme-list" class="themes"></div>
-    </section>
-
-    <section id="roadmap" class="section">
-      <div class="section-heading roadmap-heading">
-        <div>
-          <p class="eyebrow">Next 12 months</p>
-          <h2>Strategic roadmap</h2>
-        </div>
-        <div class="filters" aria-label="Roadmap filters">
-          <button class="filter active" data-filter="all" type="button">All</button>
-          <button class="filter" data-filter="active" type="button">Active</button>
-          <button class="filter" data-filter="planned" type="button">Planned</button>
-          <button class="filter" data-filter="completed" type="button">Completed</button>
-        </div>
-      </div>
-      <div id="roadmap-list" class="roadmap" aria-live="polite"></div>
     </section>
   </main>
 
@@ -93,7 +70,6 @@
     <span>ei06125 Leadership</span>
     <span>GitHub Pages</span>
   </footer>
-
   <script src="./app.js"></script>
 </body>
 </html>

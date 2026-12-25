@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>Roadmap | ei06125 Leadership</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">ei06125</p>
+      <h1>Roadmap</h1>
+    </div>
+    <nav aria-label="Leadership pages">
+      <a href="./index.html">Overview</a>
+      <a href="./themes.html">Themes</a>
+      <a class="active" href="./roadmap.html" aria-current="page">Roadmap</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-heading roadmap-heading">
+        <div>
+          <p class="eyebrow">Next 12 months</p>
+          <h2>Initiatives and epics</h2>
+        </div>
+        <div class="filters" aria-label="Roadmap filters">
+          <button class="filter active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="active" type="button">Active</button>
+          <button class="filter" data-filter="planned" type="button">Planned</button>
+          <button class="filter" data-filter="completed" type="button">Completed</button>
+        </div>
+      </div>
+      <div id="roadmap-list" class="roadmap" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>ei06125 Leadership</span>
+    <span>GitHub Pages</span>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>
