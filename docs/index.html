@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>ei06125 Leadership</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">ei06125</p>
+      <h1>Leadership dashboard</h1>
+    </div>
+    <nav aria-label="Page sections">
+      <a class="active" href="#overview">Overview</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="overview" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Now</p>
+          <h2>Delivery overview</h2>
+        </div>
+        <time id="updated-at"></time>
+      </div>
+
+      <div class="metrics" aria-label="Leadership metrics">
+        <article class="metric">
+          <span class="metric-label">Active initiatives</span>
+          <strong id="active-count">0</strong>
+          <span class="metric-note">in progress</span>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Planned</span>
+          <strong id="planned-count">0</strong>
+          <span class="metric-note">up next</span>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Completed</span>
+          <strong id="completed-count">0</strong>
+          <span class="metric-note">this roadmap</span>
+        </article>
+        <article class="metric accent">
+          <span class="metric-label">Overall progress</span>
+          <strong id="progress-total">0%</strong>
+          <span class="metric-note">weighted by work items</span>
+        </article>
+      </div>
+
+      <div class="progress-panel">
+        <div class="progress-copy">
+          <p class="eyebrow">Portfolio</p>
+          <h3>Quarterly momentum</h3>
+        </div>
+        <div class="progress-track" aria-label="Overall roadmap progress">
+          <span id="progress-bar"></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section">
+      <div class="section-heading roadmap-heading">
+        <div>
+          <p class="eyebrow">Next 12 months</p>
+          <h2>Strategic roadmap</h2>
+        </div>
+        <div class="filters" aria-label="Roadmap filters">
+          <button class="filter active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="active" type="button">Active</button>
+          <button class="filter" data-filter="planned" type="button">Planned</button>
+          <button class="filter" data-filter="completed" type="button">Completed</button>
+        </div>
+      </div>
+      <div id="roadmap-list" class="roadmap" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>ei06125 Leadership</span>
+    <span>GitHub Pages</span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
