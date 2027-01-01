@@ -1,0 +1,76 @@
+name: Theme
+description: A high-level strategic OKR aligned with vision, mission and values. It is defined, measured and optimized, and never closed.
+title: "[Theme] "
+labels: ["type:theme", "triage"]
+body:
+  - type: textarea
+    id: direction
+    attributes:
+      label: Direction
+      description: What this Theme optimizes, in one or two sentences, and how it follows from the vision, mission and values.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      description: Capability is how the work is done. Outcome is what is delivered and for whom.
+      options:
+        - Capability
+        - Outcome
+    validations:
+      required: true
+  - type: dropdown
+    id: maturity
+    attributes:
+      label: Current maturity
+      description: The CMMI level held today, with evidence in the next field. Also set the Theme Maturity field.
+      options:
+        - 0 - Incomplete
+        - 1 - Initial
+        - 2 - Managed
+        - 3 - Defined
+        - 4 - Quantitatively Managed
+        - 5 - Optimizing
+    validations:
+      required: true
+  - type: textarea
+    id: definition
+    attributes:
+      label: Definition
+      description: What the Theme means precisely enough to measure, or "not yet defined". An Initiative with the purpose Define settles it.
+    validations:
+      required: true
+  - type: textarea
+    id: measures
+    attributes:
+      label: Measure
+      description: The numbers that show movement and where they come from, or "not yet measured". An Initiative with the purpose Measure provides them.
+    validations:
+      required: true
+  - type: textarea
+    id: optimization
+    attributes:
+      label: Optimization
+      description: The direction of improvement and any target, or "not yet". Initiatives with the purpose Optimize move the measure.
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Owner
+      description: The role accountable for this Theme.
+    validations:
+      required: true
+  - type: input
+    id: review
+    attributes:
+      label: Next review date
+      description: Date in the form YYYY-MM-DD.
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of scope
+      description: What this Theme deliberately does not cover.

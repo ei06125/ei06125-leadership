@@ -1,0 +1,34 @@
+name: Decision
+description: A leadership decision to take or to record, with its options.
+title: "[Decision] "
+labels: ["intake:decision", "triage"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What has to be decided, and by when.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: Each option with its advantages, disadvantages and evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision
+      description: Filled in by the owner. The option chosen and the reason.
+  - type: textarea
+    id: affects
+    attributes:
+      label: Affects
+      description: The Themes and Initiatives this changes, as links.
+  - type: input
+    id: revisit
+    attributes:
+      label: Revisit date
+      description: Date in the form YYYY-MM-DD, or "none".
