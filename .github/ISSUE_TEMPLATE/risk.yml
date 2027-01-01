@@ -1,0 +1,53 @@
+name: Risk
+description: Something that could hold a Theme back or stop an Initiative from being delivered.
+title: "[Risk] "
+labels: ["intake:risk", "triage"]
+body:
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk
+      description: What could happen, and what it would cost.
+    validations:
+      required: true
+  - type: dropdown
+    id: likelihood
+    attributes:
+      label: Likelihood
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: Response
+      description: Avoid, reduce, transfer or accept, and the work that follows from it.
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Owner
+      description: The role accountable for watching this risk.
+    validations:
+      required: true
+  - type: input
+    id: review
+    attributes:
+      label: Next review date
+      description: Date in the form YYYY-MM-DD.
+    validations:
+      required: true
